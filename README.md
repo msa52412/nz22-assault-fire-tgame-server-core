@@ -1,8 +1,8 @@
-# NZ 22 本地私服 server_core
+# NZ 22 tgame局内ds主机 server_core
 
-本仓库为 22 版本地私服的**服务端源码、启动链路脚本、注入层源码/构建产物与文档**。
+本仓库为 22 版**服务端源码、启动链路脚本、注入层源码/构建产物与文档**。
 **不包含客户端游戏资源（`client/TGame`、`client/Binaries` 等）**，客户端由使用者自行提供并放到本仓库根目录的 `client/` 下。
-
+https://pan.quark.cn/s/3adbbe6ff027
 ---
 
 ## 1. 目录结构
