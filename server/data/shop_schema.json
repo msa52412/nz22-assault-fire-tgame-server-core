@@ -1,0 +1,816 @@
+{
+  "source": "client/TGame/TDR/proto_c2zn.tdr",
+  "source_sha256": "c7777202d48d5b15264a911c91680ead38baf352485b77f73cf35083cd7d5d43",
+  "structures": {
+    "C2ZN_CommodityRecommendPresent": {
+      "offset": "0x22c2f0",
+      "fields": [
+        {
+          "name": "CommodityId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "RecommendId",
+          "type": 2,
+          "size": 1,
+          "capacity": 37,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "CommodityIds",
+          "type": 7,
+          "size": 4,
+          "capacity": 3,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResCommodityRecommend": {
+      "offset": "0x22beb4",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "CommodityId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ResCommodityCount",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "CommodityIds",
+          "type": 7,
+          "size": 4,
+          "capacity": 64,
+          "count_ref": "ResCommodityCount",
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "RecommendId",
+          "type": 2,
+          "size": 1,
+          "capacity": 37,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqCommodityRecommend": {
+      "offset": "0x22bc94",
+      "fields": [
+        {
+          "name": "CommodityId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ReqCommodityCount",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResDelDepotProp": {
+      "offset": "0x210f0c",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropGid",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ItemId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqDelDepotProp": {
+      "offset": "0x210cec",
+      "fields": [
+        {
+          "name": "PropGid",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ItemId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResPropRenew": {
+      "offset": "0x161a7c",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Count",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropGidLst",
+          "type": 12,
+          "size": 8,
+          "capacity": 100,
+          "count_ref": "Count",
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeTP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeGP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "TPBalance",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqPropRenew": {
+      "offset": "0x16185c",
+      "fields": [
+        {
+          "name": "Count",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropRenewLst",
+          "type": 12,
+          "size": 8,
+          "capacity": 100,
+          "count_ref": "Count",
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResPropAddAvaildPeriod": {
+      "offset": "0x16109c",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropGid",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "AvailableHour",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Durability",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PayType",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeTP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "TPBalance",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeGP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeMP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "CommodityId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqPropAddAvaildPeriod": {
+      "offset": "0x160af8",
+      "fields": [
+        {
+          "name": "PropGid",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PriceIndex",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PayType",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "CommodityId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConvertMP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "VoucherId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Price",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResBuyCommodity": {
+      "offset": "0x15f8a0",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "BuyType",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PayType",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsignneNickName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": 32
+        },
+        {
+          "name": "ConsumeTP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "TPBalance",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeGP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeMP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsumeClanCtrb",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Count",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "CommodityList",
+          "type": 1,
+          "size": 250,
+          "capacity": 20,
+          "count_ref": "Count",
+          "nested": "ShopResBuyCommodity",
+          "string_limit": null
+        },
+        {
+          "name": "ConsignneUin",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "BuyerRoleType",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ShopResBuyCommodity": {
+      "offset": "0x33104",
+      "fields": [
+        {
+          "name": "CommodityId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PriceIndex",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Count",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropLst",
+          "type": 1,
+          "size": 20,
+          "capacity": 12,
+          "count_ref": "Count",
+          "nested": "ShopResBuyProp",
+          "string_limit": null
+        }
+      ]
+    },
+    "ShopResBuyProp": {
+      "offset": "0x32d7c",
+      "fields": [
+        {
+          "name": "GID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ItemId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "AvalidHour",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Durability",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqBuyCommodity": {
+      "offset": "0x15f248",
+      "fields": [
+        {
+          "name": "BuyType",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Consignne",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConsignneNickName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": 32
+        },
+        {
+          "name": "Count",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "CommodityList",
+          "type": 1,
+          "size": 117,
+          "capacity": 20,
+          "count_ref": "Count",
+          "nested": "ShopCommodity",
+          "string_limit": null
+        },
+        {
+          "name": "PayType",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ConvertMP",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Remark",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": 256
+        }
+      ]
+    },
+    "ShopCommodity": {
+      "offset": "0x32724",
+      "fields": [
+        {
+          "name": "CommodityId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PriceIndex",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Price",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "VoucherId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "IsPermanent",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "RecommendId",
+          "type": 2,
+          "size": 1,
+          "capacity": 37,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropCount",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Props",
+          "type": 7,
+          "size": 4,
+          "capacity": 15,
+          "count_ref": "PropCount",
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    }
+  },
+  "constants": {
+    "SHOP_ERR_SUCC": 33280,
+    "SHOP_ERR_FAIL": 512,
+    "SHOP_ERR_COMMODITY_NOTEXIST": 513,
+    "SHOP_ERR_COMMODITY_OFFSALE": 514,
+    "SHOP_ERR_COMMODITY_OUTSALE": 515,
+    "SHOP_ERR_COMMODITY_CANNOTPRESENT": 516,
+    "SHOP_ERR_NOTPRIVILEGE": 517,
+    "SHOP_ERR_BUSY": 518,
+    "SHOP_ERR_COMMODITY_PERIODINVALID": 519,
+    "SHOP_ERR_TIMEOUT": 520,
+    "SHOP_ERR_SHOPCART_EMPTY": 523,
+    "SHOP_ERR_NOTENOUGHMONEY": 524,
+    "SHOP_ERR_PAYTYPE_INVALID": 525,
+    "SHOP_ERR_CANNOT_RENEW": 526,
+    "SHOP_ERR_LEVEL_LESS": 527,
+    "SHOP_ERR_PROP_SINGLE": 528,
+    "SHOP_ERR_PRESENTPAYTYPE": 529,
+    "SHOP_ERR_CONFUPDATE": 530,
+    "SHOP_ERR_LIMIT": 531,
+    "SHOP_ERR_FULL": 532,
+    "SHOP_ERR_VOUCHER_FORBID_USETO_ADDAVAILDPERIOD": 533,
+    "SHOP_ERR_DAILY_LIMIT_SELLOUT": 534,
+    "SHOP_ERR_DAILY_LIMIT_IDENTITY_LIMIT": 535,
+    "SHOP_ERR_DAILY_LIMIT_SELLTIME_LIMIT": 536,
+    "SHOP_ERR_PRICE_NOT_MATCH": 537,
+    "SHOP_ERR_PRICE_NOT_MATCH_WHEN_BUY_ADDAVAIL": 538,
+    "SHOP_ERR_ADDAVAIL_TO_PERMANENT": 539,
+    "SHOP_ERR_NEED_RELIVE": 540,
+    "SHOP_ERR_REACH_MONTH_BUY_LIMIT": 96,
+    "SHOP_ERR_CHECK_PACKAGEDISCOUNT_FAIL": 97,
+    "SHOP_ERR_CHECK_SECRETCONSTRACT_FAIL": 98,
+    "SHOP_ERR_OVER_BUY_TIMES": 753,
+    "SHOP_ERR_VOUCHER_FORBID_BUY": 754,
+    "COMMODITY_RECOMMEND_ERR_SUCC": 10241,
+    "COMMODITY_RECOMMEND_ERR_FAIL": 10242,
+    "MAX_COMMODITY_RECOMMEND_COUNT": 64,
+    "ID_C2ZN_REQ_DEL_DEPOT_PROP": 41319,
+    "ID_ZN2C_RES_DEL_DEPOT_PROP": 41320,
+    "ID_C2ZN_REQ_BUYCOMMODITY": 42245,
+    "ID_ZN2C_RES_BUYCOMMODITY": 42246,
+    "ID_C2ZN_REQ_PROPRENEW": 42251,
+    "ID_ZN2C_RES_PROPRENEW": 42252,
+    "ID_C2ZN_REQ_COMMODITY_RECOMMEND": 13313,
+    "ID_ZN2C_RES_COMMODITY_RECOMMEND": 13314,
+    "ID_C2ZN_NTF_COMMODITY_RECOMMEND_PRESENT": 13315
+  }
+}

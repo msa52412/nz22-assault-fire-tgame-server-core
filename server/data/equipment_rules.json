@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "item_source_sha256": "6c7aa86c87c0c5985be352a6c6427c2dbf87690e6f86d1ee302e00227ac9696e",
+  "sources": [
+    {
+      "path": "TGame/Config/DefaultCommonDataLibrary.ini",
+      "sha256": "7037feeb910a2a7c5df85a0474e82bb82763d839539bdec3e295065fef38058c",
+      "decoded_sha256": "e28f03beb51ef07790079ff68848a9da72c198df4dc6628b39a7eca0bf96305e",
+      "decoded_bytes": 216298,
+      "encoding": "gbk"
+    },
+    {
+      "path": "TGame/TGameConfig/TCommonDataLibrary.ini",
+      "sha256": "cb6fe79e37b68f396ca09bc9dbe78aeb463fef422830f8a73001c4d2fada59d8",
+      "decoded_sha256": "280eaeca4f22f00d74c060bd88f9e410b9889c94d1b1d208a8764686d2d6112b",
+      "decoded_bytes": 400586,
+      "encoding": "utf-16-le BOM"
+    }
+  ],
+  "mutation_groups": [
+    {
+      "nIndex": 0,
+      "sTitleName": "人类",
+      "EquipNum": 1,
+      "MItemId": 0,
+      "MutationSkillItemIDArray": [
+        101212,
+        101213,
+        101214,
+        101215,
+        101216
+      ],
+      "source_line": 499
+    },
+    {
+      "nIndex": 1,
+      "sTitleName": "暴怒者",
+      "EquipNum": 1,
+      "MItemId": 0,
+      "MutationSkillItemIDArray": [
+        101219,
+        101222,
+        101224
+      ],
+      "source_line": 500
+    },
+    {
+      "nIndex": 2,
+      "sTitleName": "捕猎者",
+      "EquipNum": 1,
+      "MItemId": 0,
+      "MutationSkillItemIDArray": [
+        101217,
+        101220,
+        101223
+      ],
+      "source_line": 501
+    },
+    {
+      "nIndex": 3,
+      "sTitleName": "狂热者",
+      "EquipNum": 1,
+      "MItemId": 0,
+      "MutationSkillItemIDArray": [
+        101218,
+        101221,
+        101234
+      ],
+      "source_line": 502
+    },
+    {
+      "nIndex": 4,
+      "sTitleName": "血玫瑰",
+      "EquipNum": 1,
+      "MItemId": 0,
+      "MutationSkillItemIDArray": [
+        101231,
+        101233,
+        101235
+      ],
+      "source_line": 503
+    },
+    {
+      "nIndex": 5,
+      "sTitleName": "送葬者",
+      "EquipNum": 1,
+      "MItemId": 0,
+      "MutationSkillItemIDArray": [
+        101229,
+        101232,
+        101242
+      ],
+      "source_line": 504
+    },
+    {
+      "nIndex": 6,
+      "sTitleName": "憎恶屠夫",
+      "EquipNum": 1,
+      "MItemId": 0,
+      "MutationSkillItemIDArray": [
+        101230,
+        101241,
+        101244
+      ],
+      "source_line": 505
+    },
+    {
+      "nIndex": 7,
+      "sTitleName": "幽灵使者",
+      "EquipNum": 1,
+      "MItemId": 101273,
+      "MutationSkillItemIDArray": [
+        101239,
+        101243,
+        101236
+      ],
+      "source_line": 506
+    }
+  ],
+  "mutation_levels": [
+    {
+      "nLevelValue": 1,
+      "UnLockValue": 0,
+      "MutationUnlockItemIDArray": [
+        101217,
+        101229,
+        101237
+      ],
+      "source_line": 486
+    },
+    {
+      "nLevelValue": 2,
+      "UnLockValue": 30,
+      "MutationUnlockItemIDArray": [
+        101212
+      ],
+      "source_line": 487
+    },
+    {
+      "nLevelValue": 3,
+      "UnLockValue": 180,
+      "MutationUnlockItemIDArray": [
+        101218,
+        101230,
+        101238
+      ],
+      "source_line": 488
+    },
+    {
+      "nLevelValue": 4,
+      "UnLockValue": 380,
+      "MutationUnlockItemIDArray": [
+        101219,
+        101231,
+        101239
+      ],
+      "source_line": 489
+    },
+    {
+      "nLevelValue": 5,
+      "UnLockValue": 630,
+      "MutationUnlockItemIDArray": [
+        101213
+      ],
+      "source_line": 490
+    },
+    {
+      "nLevelValue": 6,
+      "UnLockValue": 930,
+      "MutationUnlockItemIDArray": [
+        101220,
+        101232,
+        101240
+      ],
+      "source_line": 491
+    },
+    {
+      "nLevelValue": 7,
+      "UnLockValue": 1280,
+      "MutationUnlockItemIDArray": [
+        101221,
+        101233,
+        101241
+      ],
+      "source_line": 492
+    },
+    {
+      "nLevelValue": 8,
+      "UnLockValue": 1680,
+      "MutationUnlockItemIDArray": [
+        101214
+      ],
+      "source_line": 493
+    },
+    {
+      "nLevelValue": 9,
+      "UnLockValue": 2130,
+      "MutationUnlockItemIDArray": [
+        101222,
+        101234,
+        101242
+      ],
+      "source_line": 494
+    },
+    {
+      "nLevelValue": 10,
+      "UnLockValue": 2630,
+      "MutationUnlockItemIDArray": [
+        101223,
+        101235,
+        101243
+      ],
+      "source_line": 495
+    },
+    {
+      "nLevelValue": 11,
+      "UnLockValue": 3180,
+      "MutationUnlockItemIDArray": [
+        101215
+      ],
+      "source_line": 496
+    },
+    {
+      "nLevelValue": 12,
+      "UnLockValue": 3780,
+      "MutationUnlockItemIDArray": [
+        101224,
+        101236,
+        101244
+      ],
+      "source_line": 497
+    },
+    {
+      "nLevelValue": 13,
+      "UnLockValue": 4430,
+      "MutationUnlockItemIDArray": [
+        101216
+      ],
+      "source_line": 498
+    }
+  ],
+  "unmapped_mutation_item_ids": [
+    101225,
+    101226,
+    101227,
+    101237,
+    101238,
+    101240
+  ],
+  "mutation_ownership": "root numeric1; Location=-1; replace oldest prop only within original group when EquipNum is full",
+  "unlock_authority": "owned original skill prop and, for a locked category, its original MItemId entitlement; no fabricated level progression"
+}

@@ -1,0 +1,1172 @@
+{
+  "source": "client/TGame/TDR/proto_c2zn.tdr",
+  "source_sha256": "c7777202d48d5b15264a911c91680ead38baf352485b77f73cf35083cd7d5d43",
+  "mappings": [
+    {
+      "name": "NtfFragmentPageOperate",
+      "structure": "C2ZN_NtfFragmentPageOperate",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x24b590",
+      "command": "0x3780",
+      "repeat": "0x3780",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_NTF_FRAGMENTPAGE_OPERATE",
+          "offset": "0x19070",
+          "value": "0x3780"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "NtfFragmentflow",
+      "structure": "ZN2C_NtfFragmentFlow",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x24c724",
+      "command": "0x3910",
+      "repeat": "0x3910",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_NTF_FRAGMENTFLOW",
+          "offset": "0x191e0",
+          "value": "0x3910"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ReqStartLuckyDraw",
+      "structure": "C2ZN_ReqStartLuckyDraw",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x25174c",
+      "command": "0x7001",
+      "repeat": "0x7001",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_REQ_STARTLUCKYDRAW",
+          "offset": "0x17230",
+          "value": "0x7001"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ResStartLuckyDraw",
+      "structure": "ZN2C_ResStartLuckyDraw",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x251800",
+      "command": "0x7002",
+      "repeat": "0x7002",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_RES_STARTLUCKYDRAW",
+          "offset": "0x17240",
+          "value": "0x7002"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ReqLuckyDrawing",
+      "structure": "C2ZN_ReqLuckyDrawing",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x2518b4",
+      "command": "0x7003",
+      "repeat": "0x7003",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_REQ_LUCKYDRAWING",
+          "offset": "0x17250",
+          "value": "0x7003"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ResLuckyDrawing",
+      "structure": "ZN2C_ResLuckyDrawing",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x251968",
+      "command": "0x7004",
+      "repeat": "0x7004",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_RES_LUCKYDRAWING",
+          "offset": "0x17260",
+          "value": "0x7004"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "NtfStopLuckyDraw",
+      "structure": "C2ZN_NtfStopLuckyDraw",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x251a1c",
+      "command": "0x7005",
+      "repeat": "0x7005",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_NTF_STOPLUCKYDRAW",
+          "offset": "0x17270",
+          "value": "0x7005"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "NtfAutoLuckyDraw",
+      "structure": "ZN2C_NtfAutoLuckyDraw",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x251ad0",
+      "command": "0x7006",
+      "repeat": "0x7006",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_NTF_AUTOLUCKYDRAW",
+          "offset": "0x17280",
+          "value": "0x7006"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ReqActivityRedPointInfo",
+      "structure": "C2ZN_ReqActivityRedPointInfo",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x26cb3c",
+      "command": "0xc11d",
+      "repeat": "0xc11d",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_REQ_ACTIVITY_REDPOINT_INFO",
+          "offset": "0x16b10",
+          "value": "0xc11d"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ResActivityRedPointInfo",
+      "structure": "ZN2C_ResActivityRedPointInfo",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x26cbf0",
+      "command": "0xc11f",
+      "repeat": "0xc11f",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_RES_ACTIVITY_REDPOINT_INFO",
+          "offset": "0x16b20",
+          "value": "0xc11f"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ReqLotteryExchangePropIds",
+      "structure": "C2ZN_ReqLotteryExchangePropIds",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x272320",
+      "command": "0xfa0a",
+      "repeat": "0xfa0a",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_REQ_LOTTERY_EXCHANGE_PROPIDS",
+          "offset": "0x17800",
+          "value": "0xfa0a"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ResLotteryExchangePropIds",
+      "structure": "ZN2C_ResLotteryExchangePropIds",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x2723d4",
+      "command": "0xfa0b",
+      "repeat": "0xfa0b",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_RES_LOTTERY_EXCHANGE_PROPIDS",
+          "offset": "0x17810",
+          "value": "0xfa0b"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ReqLotteryExchangeRand",
+      "structure": "C2ZN_ReqLotteryExchangeRand",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x272488",
+      "command": "0xfa0c",
+      "repeat": "0xfa0c",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_REQ_LOTTERY_EXCHANGE_RAND",
+          "offset": "0x17820",
+          "value": "0xfa0c"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ResLotteryExchangeRand",
+      "structure": "ZN2C_ResLotteryExchangeRand",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x27253c",
+      "command": "0xfa0d",
+      "repeat": "0xfa0d",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_RES_LOTTERY_EXCHANGE_RAND",
+          "offset": "0x17830",
+          "value": "0xfa0d"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ReqLotteryExchangeRandConfirm",
+      "structure": "C2ZN_ReqLotteryExchangeRandConfirm",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x2725f0",
+      "command": "0xfa0e",
+      "repeat": "0xfa0e",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_REQ_LOTTERY_EXCHANGE_RAND_CONFIRM",
+          "offset": "0x17840",
+          "value": "0xfa0e"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ResLotteryExchangeRandConfirm",
+      "structure": "ZN2C_ResLotteryExchangeRandConfirm",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x2726a4",
+      "command": "0xfa0f",
+      "repeat": "0xfa0f",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_RES_LOTTERY_EXCHANGE_RAND_CONFIRM",
+          "offset": "0x17850",
+          "value": "0xfa0f"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ReqLotteryExchangePropPool",
+      "structure": "C2ZN_ReqLotteryExchangePropPool",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x272b90",
+      "command": "0xfa16",
+      "repeat": "0xfa16",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_C2ZN_REQ_LOTTERY_EXCHANGE_PROP_POOL",
+          "offset": "0x178c0",
+          "value": "0xfa16"
+        }
+      ],
+      "wire_codec_verified": false
+    },
+    {
+      "name": "ResLotteryExchangePropPool",
+      "structure": "ZN2C_ResLotteryExchangePropPool",
+      "union": "C2ZNPkgBody",
+      "field_offset": "0x272c44",
+      "command": "0xfa17",
+      "repeat": "0xfa17",
+      "status": "tdr_union_confirmed",
+      "macro_constants": [
+        {
+          "name": "ID_ZN2C_RES_LOTTERY_EXCHANGE_PROP_POOL",
+          "offset": "0x178d0",
+          "value": "0xfa17"
+        }
+      ],
+      "wire_codec_verified": false
+    }
+  ],
+  "structures": {
+    "ZN2C_ResLotteryExchangePropPool": {
+      "offset": "0x1ae490",
+      "fields": [
+        {
+          "name": "Result",
+          "offset": "0x1ae548",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Data",
+          "offset": "0x1ae5fc",
+          "type": 1,
+          "size": 141,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "ExchangePropPoolInfo",
+          "string_limit": null
+        }
+      ]
+    },
+    "ExchangePropPoolInfo": {
+      "offset": "0xfa0e4",
+      "fields": [
+        {
+          "name": "FragmentId",
+          "offset": "0xfa19c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropCount",
+          "offset": "0xfa250",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropInfos",
+          "offset": "0xfa304",
+          "type": 1,
+          "size": 12,
+          "capacity": 9,
+          "count_ref": "PropCount",
+          "nested": "ExchangePropInfo",
+          "string_limit": null
+        },
+        {
+          "name": "CommodityId",
+          "offset": "0xfa3b8",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ResetTime",
+          "offset": "0xfa46c",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": 20
+        },
+        {
+          "name": "ExchangeId",
+          "offset": "0xfa520",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "BeginTime",
+          "offset": "0xfa5d4",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "EndTime",
+          "offset": "0xfa688",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ExchangePropInfo": {
+      "offset": "0xf9e10",
+      "fields": [
+        {
+          "name": "PropId",
+          "offset": "0xf9ec8",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropPeriod",
+          "offset": "0xf9f7c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropCount",
+          "offset": "0xfa030",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqLotteryExchangePropPool": {
+      "offset": "0x1ae324",
+      "fields": [
+        {
+          "name": "FragmentId",
+          "offset": "0x1ae3dc",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResLotteryExchangeRandConfirm": {
+      "offset": "0x1b07ec",
+      "fields": [
+        {
+          "name": "Result",
+          "offset": "0x1b08a4",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "FragmentId",
+          "offset": "0x1b0958",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropId",
+          "offset": "0x1b0a0c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqLotteryExchangeRandConfirm": {
+      "offset": "0x1b0464",
+      "fields": [
+        {
+          "name": "Comfirm",
+          "offset": "0x1b051c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "FragmentId",
+          "offset": "0x1b05d0",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropId",
+          "offset": "0x1b0684",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ExchangeId",
+          "offset": "0x1b0738",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResLotteryExchangeRand": {
+      "offset": "0x1afec0",
+      "fields": [
+        {
+          "name": "Result",
+          "offset": "0x1aff78",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "FragmentId",
+          "offset": "0x1b002c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropId",
+          "offset": "0x1b00e0",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Compensate",
+          "offset": "0x1b0194",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ReturnConsume",
+          "offset": "0x1b0248",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Flag",
+          "offset": "0x1b02fc",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "RandExtraReward",
+          "offset": "0x1b03b0",
+          "type": 1,
+          "size": 12,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "LotteryExchangeRandExtraReward",
+          "string_limit": null
+        }
+      ]
+    },
+    "LotteryExchangeRandExtraReward": {
+      "offset": "0x12403c",
+      "fields": [
+        {
+          "name": "RewardPropId",
+          "offset": "0x1240f4",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "RewardPropNum",
+          "offset": "0x1241a8",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "RewardPropTime",
+          "offset": "0x12425c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqLotteryExchangeRand": {
+      "offset": "0x1afca0",
+      "fields": [
+        {
+          "name": "FragmentId",
+          "offset": "0x1afd58",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ExchangeId",
+          "offset": "0x1afe0c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResLotteryExchangePropIds": {
+      "offset": "0x1ae8d0",
+      "fields": [
+        {
+          "name": "Result",
+          "offset": "0x1ae988",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "FragmentId",
+          "offset": "0x1aea3c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropCount",
+          "offset": "0x1aeaf0",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropIds",
+          "offset": "0x1aeba4",
+          "type": 7,
+          "size": 4,
+          "capacity": 12,
+          "count_ref": "PropCount",
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "VoucherCount",
+          "offset": "0x1aec58",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ResetTime",
+          "offset": "0x1aed0c",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": 20
+        }
+      ]
+    },
+    "C2ZN_ReqLotteryExchangePropIds": {
+      "offset": "0x1ae6b0",
+      "fields": [
+        {
+          "name": "FragmentId",
+          "offset": "0x1ae768",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ExchangeId",
+          "offset": "0x1ae81c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResActivityRedPointInfo": {
+      "offset": "0x1a3b60",
+      "fields": [
+        {
+          "name": "Result",
+          "offset": "0x1a3c18",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Uin",
+          "offset": "0x1a3ccc",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "RedPointNum",
+          "offset": "0x1a3d80",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqActivityRedPointInfo": {
+      "offset": "0x1a39f4",
+      "fields": [
+        {
+          "name": "Uin",
+          "offset": "0x1a3aac",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_NtfAutoLuckyDraw": {
+      "offset": "0x1a542c",
+      "fields": [
+        {
+          "name": "valid_id",
+          "offset": "0x1a54e4",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "box_id",
+          "offset": "0x1a5598",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "count",
+          "offset": "0x1a564c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "chestprops",
+          "offset": "0x1a5700",
+          "type": 1,
+          "size": 12,
+          "capacity": 5,
+          "count_ref": "count",
+          "nested": "ChestProp",
+          "string_limit": null
+        }
+      ]
+    },
+    "ChestProp": {
+      "offset": "0xf81d4",
+      "fields": [
+        {
+          "name": "ItemId",
+          "offset": "0xf828c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "UseHour",
+          "offset": "0xf8340",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "ChestsType",
+          "offset": "0xf83f4",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_NtfStopLuckyDraw": {
+      "offset": "0x1a52c0",
+      "fields": [
+        {
+          "name": "valid_id",
+          "offset": "0x1a5378",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResLuckyDrawing": {
+      "offset": "0x1a4f38",
+      "fields": [
+        {
+          "name": "valid_id",
+          "offset": "0x1a4ff0",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "box_id",
+          "offset": "0x1a50a4",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "count",
+          "offset": "0x1a5158",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "chestprops",
+          "offset": "0x1a520c",
+          "type": 1,
+          "size": 12,
+          "capacity": 5,
+          "count_ref": "count",
+          "nested": "ChestProp",
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqLuckyDrawing": {
+      "offset": "0x1a4d18",
+      "fields": [
+        {
+          "name": "valid_id",
+          "offset": "0x1a4dd0",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "box_id",
+          "offset": "0x1a4e84",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_ResStartLuckyDraw": {
+      "offset": "0x1a4af8",
+      "fields": [
+        {
+          "name": "valid_id",
+          "offset": "0x1a4bb0",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "score",
+          "offset": "0x1a4c64",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_ReqStartLuckyDraw": {
+      "offset": "0x1a498c",
+      "fields": [
+        {
+          "name": "uin",
+          "offset": "0x1a4a44",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "ZN2C_NtfFragmentFlow": {
+      "offset": "0x2370f8",
+      "fields": [
+        {
+          "name": "NtfType",
+          "offset": "0x2371b0",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Count",
+          "offset": "0x237264",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Records",
+          "offset": "0x237318",
+          "type": 1,
+          "size": 30,
+          "capacity": 100,
+          "count_ref": "Count",
+          "nested": "PlayerNtfFragmentFlow",
+          "string_limit": null
+        }
+      ]
+    },
+    "PlayerNtfFragmentFlow": {
+      "offset": "0x1210f8",
+      "fields": [
+        {
+          "name": "Time",
+          "offset": "0x1211b0",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "FlowType",
+          "offset": "0x121264",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "FragmentType",
+          "offset": "0x121318",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Number",
+          "offset": "0x1213cc",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "Current",
+          "offset": "0x121480",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropId",
+          "offset": "0x121534",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropTime",
+          "offset": "0x1215e8",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        },
+        {
+          "name": "PropCount",
+          "offset": "0x12169c",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    },
+    "C2ZN_NtfFragmentPageOperate": {
+      "offset": "0x23100c",
+      "fields": [
+        {
+          "name": "Operate",
+          "offset": "0x2310c4",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null,
+          "string_limit": null
+        }
+      ]
+    }
+  },
+  "scalar_byte_order": "network BE; uint64 requires explicit field interpretation at caller",
+  "native_opcode_handler": false,
+  "real_client_fixture": false
+}

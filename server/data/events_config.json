@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "fragments": [
+    {"item_id": 101517, "label": "精良道具碎片"},
+    {"item_id": 101144, "label": "稀有道具碎片"},
+    {"item_id": 102111, "label": "史诗道具碎片"},
+    {"item_id": 102432, "label": "自选道具碎片"}
+  ],
+  "events": [
+    {
+      "id": "local_fragment_lab",
+      "title": "本地碎片活动（GM发布后开放）",
+      "button": "碎片活动",
+      "enabled": false,
+      "starts_at": 0,
+      "ends_at": 0,
+      "conditions": {"min_level": 1},
+      "actions": [
+        {
+          "id": "daily_fragments",
+          "label": "每日领取精良碎片",
+          "kind": "claim",
+          "enabled": true,
+          "conditions": {"min_level": 1},
+          "cost": {},
+          "limits": {"daily": 1},
+          "rewards": [{"kind": "fragment", "item_id": 101517, "quantity": 5}]
+        },
+        {
+          "id": "fragment_lottery",
+          "native_fragment_id": 101517,
+          "label": "精良碎片抽奖",
+          "kind": "lottery",
+          "enabled": true,
+          "conditions": {"min_level": 1},
+          "cost": {"wallet": {"nzx": 10}, "fragments": [{"item_id": 101517, "quantity": 1}]},
+          "limits": {"daily": 20, "total": 200},
+          "pool": [
+            {"id": "mp5_24h", "weight": 60, "rewards": [{"kind": "item", "item_id": 100003, "quantity": 1, "period_hours": 24}]},
+            {"id": "desert_eagle_72h", "weight": 30, "rewards": [{"kind": "item", "item_id": 100005, "quantity": 1, "period_hours": 72}]},
+            {"id": "ak47_permanent", "weight": 10, "rewards": [{"kind": "item", "item_id": 100006, "quantity": 1, "period_hours": -1}]}
+          ]
+        },
+        {
+          "id": "exchange_ak47",
+          "label": "精良碎片兑换AK47",
+          "kind": "claim",
+          "enabled": true,
+          "conditions": {"min_level": 1},
+          "cost": {"fragments": [{"item_id": 101517, "quantity": 20}]},
+          "limits": {"total": 1},
+          "rewards": [{"kind": "item", "item_id": 100006, "quantity": 1, "period_hours": -1}]
+        }
+      ]
+    }
+  ]
+}

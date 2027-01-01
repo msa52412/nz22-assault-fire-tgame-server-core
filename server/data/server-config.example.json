@@ -1,0 +1,14 @@
+{
+  "data_dir": "./data",
+  "account_db": "./data/accounts.sqlite",
+  "bind_host": "127.0.0.1",
+  "advertise_host": "127.0.0.1",
+  "geo_port": 10170,
+  "zone_port": 10171,
+  "control_port": 10172,
+  "account_port": 10180,
+  "account_bind_host": "127.0.0.1",
+  "launcher_token": "0000000000000000000000000000000000000000000000000000000000000000",
+  "output_dir": "./run",
+  "seconds": 86400
+}

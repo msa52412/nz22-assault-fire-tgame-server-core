@@ -1,0 +1,10 @@
+[package]
+name = "nz-match"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+nz-wire = { path = "../nz-wire" }
+serde_json.workspace = true

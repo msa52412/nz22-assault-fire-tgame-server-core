@@ -1,0 +1,415 @@
+{
+  "source": "D:\\wq\\TGame\\TDR\\proto_c2zn.tdr",
+  "source_sha256": "c7777202d48d5b15264a911c91680ead38baf352485b77f73cf35083cd7d5d43",
+  "structures": {
+    "ZN2C_ResDelDepotProp": {
+      "offset": "0x210f0c",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "PropGid",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ItemId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_ReqDelDepotProp": {
+      "offset": "0x210cec",
+      "fields": [
+        {
+          "name": "PropGid",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ItemId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfPropOperation": {
+      "offset": "0x209b14",
+      "fields": [
+        {
+          "name": "Operation",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SubjectGID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "TargetGID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Location",
+          "type": 2,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_ResPropOperation": {
+      "offset": "0x2096d8",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Operation",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SubjectGID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "TargetGID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Location",
+          "type": 2,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_ReqPropOperation": {
+      "offset": "0x209350",
+      "fields": [
+        {
+          "name": "Operation",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SubjectGID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "TargetGID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Location",
+          "type": 2,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfPlayerProps": {
+      "offset": "0x208fc8",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "IsLastPkg",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "PropCount",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Props",
+          "type": 1,
+          "size": 70,
+          "capacity": 5,
+          "count_ref": "PropCount",
+          "nested": "PropInfo"
+        }
+      ]
+    },
+    "PropInfo": {
+      "offset": "0x2d758",
+      "fields": [
+        {
+          "name": "Uin",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "GID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ItemId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ResFlag",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "StackNum",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ObtainTime",
+          "type": 11,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Validity",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Durability",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DurabilityMax",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "OwnerGID",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Location",
+          "type": 2,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "AvailbilityHour",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "UseHour",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "GainType",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    }
+  },
+  "constants": {
+    "ZONE_ERR_SUCC": 33024,
+    "ZONE_FAIL_BADNICKNAME": 257,
+    "ZONE_FAIL_SERVERBUSY": 258,
+    "ZONE_FAIL_NICKNAMEEXIST": 259,
+    "ZONE_FAIL_NOACCOUNTEXIST": 260,
+    "ZONE_FAIL_BADROOMID": 261,
+    "ZONE_FAIL_NOTSYNCHWITHSVR": 262,
+    "ZONE_FAIL_BADPROPGID": 264,
+    "ZONE_FAIL_PROPTYPEMISMATCH": 265,
+    "ZONE_FAIL_GAMESERVERNOTHIRED": 266,
+    "ZONE_FAIL_NOCONSUMEPROP": 276,
+    "ZONE_FAIL_INPMMATCH": 277,
+    "ZONE_FAIL_CHAT_NOTINZONE": 267,
+    "ZONE_FAIL_CHAT_NOTINROOM": 268,
+    "ZONE_FAIL_CHAT_OFFLINE": 269,
+    "ZONE_FAIL_CHAT_INMATCH": 270,
+    "ZONE_FAIL_CHAT_STATUSERROR": 271,
+    "ZONE_FAIL_PROPCANNOTDROP": 16,
+    "ZONE_FAIL_CHAT_BANNED": 272,
+    "ZONE_FAIL_CHAT_DIRTY": 273,
+    "ZONE_FAIL_CHAT_CLAN_FREEZE": 274,
+    "ZONE_FAIL_CHAT_INPMMATCH": 275,
+    "ZONE_FAIL_CHAT_INCMMATCH": 278,
+    "ZONE_FAIL_CHAT_INHAPPYMATCH": 279,
+    "ZONE_FAIL_CHAT_CLANBANNED": 280,
+    "ZONE_FAIL_ROOMRECRUIT_DISABLED": 281,
+    "ZONE_FAIL_CHAT_ERROR_OK": 282,
+    "ZONE_FAIL_CHAT_FAIL": 283,
+    "ZONE_FAIL_CHATSVR_FULL": 284,
+    "ZONE_FAIL_CHAT_CHATROOM_SVR_NOT_EXIST": 285,
+    "ZONE_FAIL_CHAT_REQ_TOO_FREQUENTLY": 286,
+    "ZONE_FAIL_CHAT_NOT_IN_CHATROOM": 288,
+    "ZONE_FAIL_CHAT_TOO_MANY_CHAT": 289,
+    "ZONE_FAIL_CHAT_FORBIT_CHAT": 290,
+    "ZONE_FAIL_CHATSVR_NOT_FULL": 291,
+    "ZONE_FAIL_CHAT_LEVEL_LESS": 292,
+    "ZONE_FAIL_CHAT_HAVE_BAN": 293,
+    "ZONE_FAIL_CHAT_BAN_LIST_FULL": 294,
+    "ZONE_FAIL_CHAT_ENTER_CHATROOM_TIMEOUT": 295,
+    "ZONE_FAIL_CHAT_ALREADY_IN_CHATROOM": 296,
+    "ZONE_FAIL_CHAT_CHAT_ROOM_CLOSED": 297,
+    "ZONE_FAIL_CHAT_SWITCH_SAME_CHATROOM": 298,
+    "ZONE_FAIL_CHAT_CREDITSCORE_TOO_LOW": 299,
+    "ZONE_FAIL_OPEN_GAME": 300,
+    "ZONE_FAIL_CHANNEL_ROOM_FULL": 336,
+    "ZONE_FAIL_CHANNEL_BADID": 337,
+    "ZONE_FAIL_CHANNEL_FULL": 338,
+    "ZONE_FAIL_CHANNEL_ALL_FULL": 339,
+    "ZONE_FAIL_CHANNEL_LEVEL_TOO_LOW": 340,
+    "ZONE_FAIL_CHANNEL_LEVEL_TOO_HIGH": 341,
+    "ZONE_FAIL_CHANNEL_NOT_JOIN_CLAN": 342,
+    "ZONE_FAIL_PARAM_ERROR": 352,
+    "ZONE_FAIL_SKILLGRIDLIMIT": 353,
+    "ZONE_FAIL_FULLDURABILITY": 354,
+    "ZONE_FAIL_INVALID_ROLE": 421,
+    "ZONE_FAIL_CANNOTTAKEOFF": 422,
+    "ZONE_FAIL_REGISTER_EXCEEDMAXCOUNT": 355,
+    "ZONE_FAIL_TALENTLEVELNOTREACHED": 428,
+    "ZONE_FAIL_GROUPALREADYLEARNED": 429,
+    "ZONE_FAIL_NOPRESKILLLEAREND": 430,
+    "ZONE_FAIL_NOENOUGHSKILLPOINT": 431,
+    "ZONE_FAIL_UPDATESKILLDUPLICATE": 432,
+    "ZONE_FAIL_NOTALENTSKILLRESETCARD": 433,
+    "ZONE_FAIL_TALENTSKILLNOTFOUND": 434,
+    "ZONE_FAIL_SKILLPREGROUPNOTLEARNED": 440,
+    "ZONE_FAIL_TALENTSKILCANNOTOPERATOR": 457,
+    "ZONE_FAIL_FUNITEM_NOT_ENOUGH": 1058,
+    "ZONE_FAIL_PROP_NOT_EXIST": 1059,
+    "ZONE_FAIL_PROP_NOT_DELETABLE": 1062,
+    "ZONE_FAIL_PROP_NOT_DONATABLE": 1073,
+    "ZONE_FAIL_DO_NOT_HAVE_LIE_YAN_PROP": 1121,
+    "ZONE_FAIL_PROP_RECYCLE_FULL": 1138,
+    "ZONE_FAIL_NOTFOUNDSUBJECT": 9616,
+    "ZONE_FAIL_MISWEAPONTYPE": 9617,
+    "ZONE_FAIL_OPERATIONNOTKZROLE": 9618,
+    "EPropOperation_Equip": 0,
+    "EPropOperation_TakeOff": 1,
+    "EPropOperation_Drop": 2,
+    "ID_ZN2C_NTF_PLAYERPROPS": 40966,
+    "ID_C2ZN_REQ_PROPOPERATION": 40968,
+    "ID_ZN2C_RES_PROPOPERATION": 40969,
+    "ID_ZN2C_NTF_PROPOPERATION": 40971,
+    "ID_C2ZN_REQ_DEL_DEPOT_PROP": 41319,
+    "ID_ZN2C_RES_DEL_DEPOT_PROP": 41320
+  }
+}

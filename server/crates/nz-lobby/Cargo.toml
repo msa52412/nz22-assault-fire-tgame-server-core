@@ -1,0 +1,22 @@
+[package]
+name = "nz-lobby"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+nz-wire = { path = "../nz-wire" }
+nz-tdr = { path = "../nz-tdr" }
+nz-domain = { path = "../nz-domain" }
+nz-catalog = { path = "../nz-catalog" }
+nz-store = { path = "../nz-store" }
+nz-services = { path = "../nz-services" }
+nz-evidence = { path = "../nz-evidence" }
+nz-match = { path = "../nz-match" }
+serde_json.workspace = true
+tokio = { workspace = true, features = ["io-util", "time", "sync", "net", "rt", "macros"] }
+getrandom.workspace = true
+sha2.workspace = true
+subtle.workspace = true
+chrono = { workspace = true }

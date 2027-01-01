@@ -1,0 +1,1198 @@
+{
+  "source": "D:/nz22/client/TGame/TDR/proto_c2zn.tdr",
+  "source_sha256": "c3e2bb899c3bbdb4c8805039eab323d9b827281fc6b71ce1725c0d43dde91590",
+  "structures": {
+    "GameServerInfo": {
+      "offset": "0x33bd4",
+      "fields": [
+        {
+          "name": "Ip",
+          "type": 19,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Port",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DSKey",
+          "type": 3,
+          "size": 1,
+          "capacity": 16,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Domain",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "IsUseDomain",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "MatchSettings": {
+      "offset": "0xf5168",
+      "fields": [
+        {
+          "name": "ModeId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MapId",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MapString",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SubModeId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Flags",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Type",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Value",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RespawnTime",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RecodeType",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "LiveDelaySec",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "InitialMoney",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ClientVersion",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "MatchRoomPlayerInfo": {
+      "offset": "0xf5a90",
+      "fields": [
+        {
+          "name": "Uin",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "NickName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "State",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Flags",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SeatIndex",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SpecEquipFlags",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "PMTitleName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "CardId",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "KZFightPower",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "BasicMatchRoomInfo": {
+      "offset": "0xf619c",
+      "fields": [
+        {
+          "name": "Id",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DisplayeId",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "QQTalkRoomId",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Name",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "OwnerName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MatchSettings",
+          "type": 1,
+          "size": 28,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchSettings"
+        },
+        {
+          "name": "FighterCapacity",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ObserverCapacity",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "FighterCount",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ObserverCount",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ClanName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "PVESuiteFlag",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RoomPing",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "CreationSuiteFlag",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "BussinessSuiteFlag",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "PersonMatch_LodingMember": {
+      "offset": "0xfcc10",
+      "fields": [
+        {
+          "name": "Uin",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Alias",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Nickname",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "PMTitleName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Camp",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "LestChampion",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Experience",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MainWeaponPropId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MainWeaponSkinItemId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RolePropId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ReLiveFlag",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Level",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Flag",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "MatchRoomInfo": {
+      "offset": "0x1480a8",
+      "fields": [
+        {
+          "name": "RoomId",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DisplayeId",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "QQTalkRoomId",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SubChannelId",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Name",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MatchSettings",
+          "type": 1,
+          "size": 28,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchSettings"
+        },
+        {
+          "name": "FighterCapacity",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ObserverCapacity",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "FighterCount",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ObserverCount",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "PlayerCount",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "PlayerInfos",
+          "type": 1,
+          "size": 30,
+          "capacity": 32,
+          "count_ref": "PlayerCount",
+          "nested": "MatchRoomPlayerInfo"
+        },
+        {
+          "name": "ClanName",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "MatchRoomFilterInfo": {
+      "offset": "0x148a84",
+      "fields": [
+        {
+          "name": "ModeId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MapId",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Flags",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "AtLeastCount",
+          "type": 2,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_ReqMatchRoomList": {
+      "offset": "0x148e0c",
+      "fields": [
+        {
+          "name": "FilterInfo",
+          "type": 1,
+          "size": 9,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchRoomFilterInfo"
+        },
+        {
+          "name": "StartIndex",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RoomCount",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_ResMatchRoomList": {
+      "offset": "0x1490e0",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "TotalRoomNum",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RoomCount",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RoomInfos",
+          "type": 1,
+          "size": 69,
+          "capacity": 32,
+          "count_ref": "RoomCount",
+          "nested": "BasicMatchRoomInfo"
+        },
+        {
+          "name": "EnableRoomSortByPing",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DisplayerThreshold",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "EnableDisplayerPoint",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_ReqEnterMatchRoomById": {
+      "offset": "0x149684",
+      "fields": [
+        {
+          "name": "RoomId",
+          "type": 12,
+          "size": 8,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Password",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "IsTracing",
+          "type": 2,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_ResEnterMatchRoom": {
+      "offset": "0x149efc",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "RoomInfo",
+          "type": 1,
+          "size": 1017,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchRoomInfo"
+        }
+      ]
+    },
+    "C2ZN_ReqLeaveMatchRoom": {
+      "offset": "0x14a288",
+      "fields": [
+        {
+          "name": "Reason",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_ResLeaveMatchRoom": {
+      "offset": "0x14a3f4",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Reason",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_ReqCreateMatchRoom": {
+      "offset": "0x14a834",
+      "fields": [
+        {
+          "name": "Name",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MatchSettings",
+          "type": 1,
+          "size": 28,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchSettings"
+        },
+        {
+          "name": "FighterCapacity",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ObserverCapacity",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Password",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "GameServerInfo",
+          "type": 1,
+          "size": 24,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "GameServerInfo"
+        }
+      ]
+    },
+    "ZN2C_NtfChangeMatchRoomOwner": {
+      "offset": "0x14b168",
+      "fields": [
+        {
+          "name": "OldSeatIndex",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "NewSeatIndex",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Password",
+          "type": 21,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfSetReady": {
+      "offset": "0x14bcc0",
+      "fields": [
+        {
+          "name": "SeatIndex",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "ReadyState",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfStartMatch": {
+      "offset": "0x14d20c",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DSInfo",
+          "type": 1,
+          "size": 24,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "GameServerInfo"
+        },
+        {
+          "name": "Count",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Members",
+          "type": 1,
+          "size": 37,
+          "capacity": 32,
+          "count_ref": "Count",
+          "nested": "PersonMatch_LodingMember"
+        }
+      ]
+    },
+    "C2ZN_ReqSetMatchSettings": {
+      "offset": "0x155a30",
+      "fields": [
+        {
+          "name": "MatchSettings",
+          "type": 1,
+          "size": 28,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchSettings"
+        }
+      ]
+    },
+    "ZN2C_ResSetMatchSettings": {
+      "offset": "0x155b9c",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MatchSettings",
+          "type": 1,
+          "size": 28,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchSettings"
+        }
+      ]
+    },
+    "ZN2C_NtfSetMatchSettings": {
+      "offset": "0x155dbc",
+      "fields": [
+        {
+          "name": "MatchSettings",
+          "type": 1,
+          "size": 28,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "MatchSettings"
+        }
+      ]
+    },
+    "ZN2C_NtfSyncMatchRoomState": {
+      "offset": "0x1567a8",
+      "fields": [
+        {
+          "name": "RoomFlags",
+          "type": 8,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_ReqJoinMatch": {
+      "offset": "0x14c8d4",
+      "fields": [
+        {
+          "name": "PlayMode",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_ResJoinMatch": {
+      "offset": "0x14ca40",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DSInfo",
+          "type": 1,
+          "size": 24,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "GameServerInfo"
+        },
+        {
+          "name": "Count",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Members",
+          "type": 1,
+          "size": 37,
+          "capacity": 32,
+          "count_ref": "Count",
+          "nested": "PersonMatch_LodingMember"
+        }
+      ]
+    },
+    "C2ZN_ReqSetInMatch": {
+      "offset": "0x155758",
+      "fields": [
+        {
+          "name": "IsInMatch",
+          "type": 2,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfSetInMatch": {
+      "offset": "0x1558c4",
+      "fields": [
+        {
+          "name": "SeatIndex",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfLoadingPlayer": {
+      "offset": "0x14da88",
+      "fields": [
+        {
+          "name": "Count",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "Members",
+          "type": 1,
+          "size": 37,
+          "capacity": 32,
+          "count_ref": "Count",
+          "nested": "PersonMatch_LodingMember"
+        }
+      ]
+    },
+    "ZN2C_NtfDSExit": {
+      "offset": "0x14d594",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_NtfPMReconnect": {
+      "offset": "0x1afc54",
+      "fields": [
+        {
+          "name": "IsReconnect",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfPMReconnectInfo": {
+      "offset": "0x1af764",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "DSInfo",
+          "type": 1,
+          "size": 24,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": "GameServerInfo"
+        },
+        {
+          "name": "ModeId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "SubModeId",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "MapId",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        },
+        {
+          "name": "OnlineMatchType",
+          "type": 7,
+          "size": 4,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "C2ZN_ReqQuitMatch": {
+      "offset": "0x14cdc8",
+      "fields": [
+        {
+          "name": "Padding",
+          "type": 3,
+          "size": 1,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_ResQuitMatch": {
+      "offset": "0x14cf34",
+      "fields": [
+        {
+          "name": "Result",
+          "type": 6,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    },
+    "ZN2C_NtfQuitMatch": {
+      "offset": "0x14d0a0",
+      "fields": [
+        {
+          "name": "SeatIndex",
+          "type": 5,
+          "size": 2,
+          "capacity": 1,
+          "count_ref": null,
+          "nested": null
+        }
+      ]
+    }
+  }
+}

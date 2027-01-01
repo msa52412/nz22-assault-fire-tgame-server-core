@@ -1,0 +1,20 @@
+[package]
+name = "nz-account"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+nz-store = { path = "../nz-store" }
+serde.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["io-util"] }
+chrono.workspace = true
+subtle.workspace = true
+getrandom.workspace = true
+sha2.workspace = true
+hmac.workspace = true
+
+[dev-dependencies]
+nz-catalog = { path = "../nz-catalog" }

@@ -1,0 +1,14 @@
+[package]
+name = "nz-services"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+nz-wire = { path = "../nz-wire" }
+nz-tdr = { path = "../nz-tdr" }
+nz-domain = { path = "../nz-domain" }
+nz-store = { path = "../nz-store" }
+serde_json.workspace = true
+sha2.workspace = true

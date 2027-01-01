@@ -1,0 +1,20 @@
+[package]
+name = "nz-store"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+nz-wire = { path = "../nz-wire" }
+nz-tdr = { path = "../nz-tdr" }
+nz-catalog = { path = "../nz-catalog" }
+nz-domain = { path = "../nz-domain" }
+rusqlite.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hmac.workspace = true
+pbkdf2.workspace = true
+subtle.workspace = true
+getrandom.workspace = true
+chrono.workspace = true

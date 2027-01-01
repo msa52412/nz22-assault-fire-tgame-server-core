@@ -1,0 +1,2162 @@
+{
+  "source": "pve_audit/travel_candidates.json; strict shipped TDR/config/resource/class evidence; legacy aliases excluded; +ATD tower-defense entries from proto_c2cs.tdr ERoomAllocMap_ATD* / EMode_ATD*",
+  "runtime_pawn_verified_all_maps": false,
+  "maps": [
+    {
+      "mode_id": 260,
+      "map_id": 413,
+      "display_name": "月球乱序",
+      "package": "AD23-Capital_221_Main",
+      "game_class": "TGAD23Game.TGAD23Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_221/AD23-Capital_221_Main.udk",
+      "submodes": [
+        4097,
+        4099
+      ],
+      "tdr_enum": "ERoomAllocMap_AD23_Capital_221_Main",
+      "tdr_record": "0x3bf0",
+      "config_line": 1929
+    },
+    {
+      "mode_id": 260,
+      "map_id": 411,
+      "display_name": "夜阑之都",
+      "package": "AD22-Capital_220_Main",
+      "game_class": "TGAD22Game.TGAD22Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_220/AD22-Capital_220_Main.udk",
+      "submodes": [
+        4097,
+        4099
+      ],
+      "tdr_enum": "ERoomAllocMap_AD22_Capital_220_Main",
+      "tdr_record": "0x3bd0",
+      "config_line": 1927
+    },
+    {
+      "mode_id": 260,
+      "map_id": 406,
+      "display_name": "荒废都市",
+      "package": "AD20-Capital_230_Main",
+      "game_class": "TGAD20Game.TGAD20Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_230/AD20-Capital_230_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD20_Capital_230_Main",
+      "tdr_record": "0x3b80",
+      "config_line": 1923
+    },
+    {
+      "mode_id": 260,
+      "map_id": 403,
+      "display_name": "暮光之境",
+      "package": "AD19-Capital_190_Main",
+      "game_class": "TGAD19Game.TGAD19Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_190/AD19-Capital_190_Main.udk",
+      "submodes": [
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD19_Capital_190_Main",
+      "tdr_record": "0x3b60",
+      "config_line": 1921
+    },
+    {
+      "mode_id": 260,
+      "map_id": 398,
+      "display_name": "雪山传说",
+      "package": "AD18-Capital_180_Main",
+      "game_class": "TGAD18Game.TGAD18Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_180/AD18-Capital_180_Main.udk",
+      "submodes": [
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD18_Capital_180_Main",
+      "tdr_record": "0x3b20",
+      "config_line": 1917
+    },
+    {
+      "mode_id": 260,
+      "map_id": 392,
+      "display_name": "长白天境",
+      "package": "AD17-Capital_170_Main",
+      "game_class": "TGAD17Game.TGAD17Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_170/AD17-Capital_170_Main.udk",
+      "submodes": [
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD17_Capital_170_Main",
+      "tdr_record": "0x3ae0",
+      "config_line": 1912
+    },
+    {
+      "mode_id": 260,
+      "map_id": 387,
+      "display_name": "樱之都",
+      "package": "AD16-Capital_160_Main",
+      "game_class": "TGAD16Game.TGAD16Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_160/AD16-Capital_160_Main.udk",
+      "submodes": [
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD16_Capital_160_Main",
+      "tdr_record": "0x3a90",
+      "config_line": 1906
+    },
+    {
+      "mode_id": 260,
+      "map_id": 380,
+      "display_name": "再临大都会",
+      "package": "AD14-Capital_150_Main",
+      "game_class": "TGAD14Game.TGAD14Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_150/AD14-Capital_150_Main.udk",
+      "submodes": [
+        4097,
+        4099
+      ],
+      "tdr_enum": "ERoomAllocMap_AD14_Capital_150_Main",
+      "tdr_record": "0x3a70",
+      "config_line": 1902
+    },
+    {
+      "mode_id": 260,
+      "map_id": 350,
+      "display_name": "暮光古堡",
+      "package": "AD13-Capital_140_Main",
+      "game_class": "TGAD13Game.TGAD13Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_140/AD13-Capital_140_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD13_Capital_140_Main",
+      "tdr_record": "0x3a00",
+      "config_line": 1892
+    },
+    {
+      "mode_id": 260,
+      "map_id": 344,
+      "display_name": "捧月沟",
+      "package": "AD12-Capital_130_Main",
+      "game_class": "TGAD12Game.TGAD12Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_130/AD12-Capital_130_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD12_Capital_130_Main",
+      "tdr_record": "0x39a0",
+      "config_line": 1886
+    },
+    {
+      "mode_id": 260,
+      "map_id": 340,
+      "display_name": "精绝古城",
+      "package": "AD10-Capital_110_Main",
+      "game_class": "TGAD10Game.TGAD10Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_110/AD10-Capital_110_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD10_Capital_110_Main",
+      "tdr_record": "0x3950",
+      "config_line": 1879
+    },
+    {
+      "mode_id": 260,
+      "map_id": 311,
+      "display_name": "九州龙陵",
+      "package": "AD9-Capital_100_Main",
+      "game_class": "TGAD9Game.TGAD9Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_100/AD9-Capital_100_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD9_Capital_100_Main",
+      "tdr_record": "0x3900",
+      "config_line": 1869
+    },
+    {
+      "mode_id": 260,
+      "map_id": 303,
+      "display_name": "樱之谷",
+      "package": "AD8-Capital_90_Main",
+      "game_class": "TGAD8Game.TGAD8Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_90/AD8-Capital_90_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD8_Capital_90_Main",
+      "tdr_record": "0x38f0",
+      "config_line": 1864
+    },
+    {
+      "mode_id": 260,
+      "map_id": 282,
+      "display_name": "禁魔岛",
+      "package": "AD6-Capital_70_Main",
+      "game_class": "TGAD6Game.TGAD6Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_70/AD6-Capital_70_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD6_Capital_70",
+      "tdr_record": "0x38a0",
+      "config_line": 1855
+    },
+    {
+      "mode_id": 260,
+      "map_id": 231,
+      "display_name": "雪域迷踪",
+      "package": "AD5-Capital_60_Main",
+      "game_class": "TGAD5Game.TGAD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_60/AD5-Capital_60_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_Capital_60",
+      "tdr_record": "0x3780",
+      "config_line": 1827
+    },
+    {
+      "mode_id": 260,
+      "map_id": 210,
+      "display_name": "樱之城",
+      "package": "AD4-Capital_50_Main",
+      "game_class": "TGAD4Game.TGAD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_50/AD4-Capital_50_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_Capital_50",
+      "tdr_record": "0x3730",
+      "config_line": 1816
+    },
+    {
+      "mode_id": 260,
+      "map_id": 164,
+      "display_name": "黑暗复活节",
+      "package": "AD2-Capital_30_Main",
+      "game_class": "TGAD2Game.TGAD2Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_30/AD2-Capital_30_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_Capital_30",
+      "tdr_record": "0x36d0",
+      "config_line": 1795
+    },
+    {
+      "mode_id": 260,
+      "map_id": 113,
+      "display_name": "大都会",
+      "package": "AD-Capital_20_Main",
+      "game_class": "TGADGame.TGADGame",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_20/AD-Capital_20_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4102
+      ],
+      "tdr_enum": "ERoomAllocMap_AD_Capital_20",
+      "tdr_record": "0x36a0",
+      "config_line": 1788
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 273,
+      "display_name": "ATD1-Capital_44_Main",
+      "package": "ATD1-Capital_44_Main",
+      "game_class": "TGATD1Game.TGATD1Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_44/ATD1-Capital_44_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 273,
+      "display_name": "ATD1-Capital_44_Main",
+      "package": "ATD1-Capital_44_Main",
+      "game_class": "TGATD1Game.TGATD1Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_44/ATD1-Capital_44_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 273,
+      "display_name": "ATD1-Capital_44_Main",
+      "package": "ATD1-Capital_44_Main",
+      "game_class": "TGATD1Game.TGATD1Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_44/ATD1-Capital_44_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 273,
+      "display_name": "ATD1-Capital_44_Main",
+      "package": "ATD1-Capital_44_Main",
+      "game_class": "TGATD1Game.TGATD1Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_44/ATD1-Capital_44_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 295,
+      "display_name": "ATD2-Capital_77_Main",
+      "package": "ATD2-Capital_77_Main",
+      "game_class": "TGATD2Game.TGATD2Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_77/ATD2-Capital_77_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 295,
+      "display_name": "ATD2-Capital_77_Main",
+      "package": "ATD2-Capital_77_Main",
+      "game_class": "TGATD2Game.TGATD2Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_77/ATD2-Capital_77_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 295,
+      "display_name": "ATD2-Capital_77_Main",
+      "package": "ATD2-Capital_77_Main",
+      "game_class": "TGATD2Game.TGATD2Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_77/ATD2-Capital_77_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 295,
+      "display_name": "ATD2-Capital_77_Main",
+      "package": "ATD2-Capital_77_Main",
+      "game_class": "TGATD2Game.TGATD2Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_77/ATD2-Capital_77_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 319,
+      "display_name": "ATD4-Capital_99_Main",
+      "package": "ATD4-Capital_99_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_99/ATD4-Capital_99_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 319,
+      "display_name": "ATD4-Capital_99_Main",
+      "package": "ATD4-Capital_99_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_99/ATD4-Capital_99_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 319,
+      "display_name": "ATD4-Capital_99_Main",
+      "package": "ATD4-Capital_99_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_99/ATD4-Capital_99_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 319,
+      "display_name": "ATD4-Capital_99_Main",
+      "package": "ATD4-Capital_99_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_99/ATD4-Capital_99_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 333,
+      "display_name": "ATD5-Factory_55_Main",
+      "package": "ATD5-Factory_55_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_55/ATD5-Factory_55_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 333,
+      "display_name": "ATD5-Factory_55_Main",
+      "package": "ATD5-Factory_55_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_55/ATD5-Factory_55_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 333,
+      "display_name": "ATD5-Factory_55_Main",
+      "package": "ATD5-Factory_55_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_55/ATD5-Factory_55_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 333,
+      "display_name": "ATD5-Factory_55_Main",
+      "package": "ATD5-Factory_55_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_55/ATD5-Factory_55_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 341,
+      "display_name": "ATD4-Capital_111_Main",
+      "package": "ATD4-Capital_111_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_111/ATD4-Capital_111_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 341,
+      "display_name": "ATD4-Capital_111_Main",
+      "package": "ATD4-Capital_111_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_111/ATD4-Capital_111_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 341,
+      "display_name": "ATD4-Capital_111_Main",
+      "package": "ATD4-Capital_111_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_111/ATD4-Capital_111_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 341,
+      "display_name": "ATD4-Capital_111_Main",
+      "package": "ATD4-Capital_111_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_111/ATD4-Capital_111_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 342,
+      "display_name": "ATD6-Capital_78_Main",
+      "package": "ATD6-Capital_78_Main",
+      "game_class": "TGATD6Game.TGATD6Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_78/ATD6-Capital_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 342,
+      "display_name": "ATD6-Capital_78_Main",
+      "package": "ATD6-Capital_78_Main",
+      "game_class": "TGATD6Game.TGATD6Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_78/ATD6-Capital_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 342,
+      "display_name": "ATD6-Capital_78_Main",
+      "package": "ATD6-Capital_78_Main",
+      "game_class": "TGATD6Game.TGATD6Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_78/ATD6-Capital_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 342,
+      "display_name": "ATD6-Capital_78_Main",
+      "package": "ATD6-Capital_78_Main",
+      "game_class": "TGATD6Game.TGATD6Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_78/ATD6-Capital_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 347,
+      "display_name": "ATD5-Factory_56_Main",
+      "package": "ATD5-Factory_56_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_56/ATD5-Factory_56_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 347,
+      "display_name": "ATD5-Factory_56_Main",
+      "package": "ATD5-Factory_56_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_56/ATD5-Factory_56_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 347,
+      "display_name": "ATD5-Factory_56_Main",
+      "package": "ATD5-Factory_56_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_56/ATD5-Factory_56_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 347,
+      "display_name": "ATD5-Factory_56_Main",
+      "package": "ATD5-Factory_56_Main",
+      "game_class": "TGATD5Game.TGATD5Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_56/ATD5-Factory_56_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 351,
+      "display_name": "ATD4-Capital_112_Main",
+      "package": "ATD4-Capital_112_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_112/ATD4-Capital_112_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 351,
+      "display_name": "ATD4-Capital_112_Main",
+      "package": "ATD4-Capital_112_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_112/ATD4-Capital_112_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 351,
+      "display_name": "ATD4-Capital_112_Main",
+      "package": "ATD4-Capital_112_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_112/ATD4-Capital_112_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 351,
+      "display_name": "ATD4-Capital_112_Main",
+      "package": "ATD4-Capital_112_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_112/ATD4-Capital_112_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 366,
+      "display_name": "ATD7-Factory_57_Main",
+      "package": "ATD7-Factory_57_Main",
+      "game_class": "TGATD7Game.TGATD7Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_57/ATD7-Factory_57_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 366,
+      "display_name": "ATD7-Factory_57_Main",
+      "package": "ATD7-Factory_57_Main",
+      "game_class": "TGATD7Game.TGATD7Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_57/ATD7-Factory_57_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 366,
+      "display_name": "ATD7-Factory_57_Main",
+      "package": "ATD7-Factory_57_Main",
+      "game_class": "TGATD7Game.TGATD7Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_57/ATD7-Factory_57_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 366,
+      "display_name": "ATD7-Factory_57_Main",
+      "package": "ATD7-Factory_57_Main",
+      "game_class": "TGATD7Game.TGATD7Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_57/ATD7-Factory_57_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 373,
+      "display_name": "ATD4-Capital_114_Main",
+      "package": "ATD4-Capital_114_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_114/ATD4-Capital_114_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 373,
+      "display_name": "ATD4-Capital_114_Main",
+      "package": "ATD4-Capital_114_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_114/ATD4-Capital_114_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 373,
+      "display_name": "ATD4-Capital_114_Main",
+      "package": "ATD4-Capital_114_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_114/ATD4-Capital_114_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 373,
+      "display_name": "ATD4-Capital_114_Main",
+      "package": "ATD4-Capital_114_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_114/ATD4-Capital_114_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 388,
+      "display_name": "ATD10-Factory_78_Main",
+      "package": "ATD10-Factory_78_Main",
+      "game_class": "TGATD10Game.TGATD10Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_78/ATD10-Factory_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 388,
+      "display_name": "ATD10-Factory_78_Main",
+      "package": "ATD10-Factory_78_Main",
+      "game_class": "TGATD10Game.TGATD10Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_78/ATD10-Factory_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 388,
+      "display_name": "ATD10-Factory_78_Main",
+      "package": "ATD10-Factory_78_Main",
+      "game_class": "TGATD10Game.TGATD10Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_78/ATD10-Factory_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 388,
+      "display_name": "ATD10-Factory_78_Main",
+      "package": "ATD10-Factory_78_Main",
+      "game_class": "TGATD10Game.TGATD10Game",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_78/ATD10-Factory_78_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 393,
+      "display_name": "ATD12-Maya_31_Main",
+      "package": "ATD12-Maya_31_Main",
+      "game_class": "TGATD12Game.TGATD12Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_31/ATD12-Maya_31_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 393,
+      "display_name": "ATD12-Maya_31_Main",
+      "package": "ATD12-Maya_31_Main",
+      "game_class": "TGATD12Game.TGATD12Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_31/ATD12-Maya_31_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 393,
+      "display_name": "ATD12-Maya_31_Main",
+      "package": "ATD12-Maya_31_Main",
+      "game_class": "TGATD12Game.TGATD12Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_31/ATD12-Maya_31_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 393,
+      "display_name": "ATD12-Maya_31_Main",
+      "package": "ATD12-Maya_31_Main",
+      "game_class": "TGATD12Game.TGATD12Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_31/ATD12-Maya_31_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 401,
+      "display_name": "ATD14-Capital_155_Main",
+      "package": "ATD14-Capital_155_Main",
+      "game_class": "TGATD14Game.TGATD14Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_155/ATD14-Capital_155_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 401,
+      "display_name": "ATD14-Capital_155_Main",
+      "package": "ATD14-Capital_155_Main",
+      "game_class": "TGATD14Game.TGATD14Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_155/ATD14-Capital_155_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 401,
+      "display_name": "ATD14-Capital_155_Main",
+      "package": "ATD14-Capital_155_Main",
+      "game_class": "TGATD14Game.TGATD14Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_155/ATD14-Capital_155_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 401,
+      "display_name": "ATD14-Capital_155_Main",
+      "package": "ATD14-Capital_155_Main",
+      "game_class": "TGATD14Game.TGATD14Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_155/ATD14-Capital_155_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 409,
+      "display_name": "ATD16-Universe_10_Main",
+      "package": "ATD16-Universe_10_Main",
+      "game_class": "TGATD16Game.TGATD16Game",
+      "relative_resource": "TGame/CookedPC/Maps/Universe_10/ATD16-Universe_10_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 409,
+      "display_name": "ATD16-Universe_10_Main",
+      "package": "ATD16-Universe_10_Main",
+      "game_class": "TGATD16Game.TGATD16Game",
+      "relative_resource": "TGame/CookedPC/Maps/Universe_10/ATD16-Universe_10_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 409,
+      "display_name": "ATD16-Universe_10_Main",
+      "package": "ATD16-Universe_10_Main",
+      "game_class": "TGATD16Game.TGATD16Game",
+      "relative_resource": "TGame/CookedPC/Maps/Universe_10/ATD16-Universe_10_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 409,
+      "display_name": "ATD16-Universe_10_Main",
+      "package": "ATD16-Universe_10_Main",
+      "game_class": "TGATD16Game.TGATD16Game",
+      "relative_resource": "TGame/CookedPC/Maps/Universe_10/ATD16-Universe_10_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 410,
+      "display_name": "ATD4-Capital_115_Main",
+      "package": "ATD4-Capital_115_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_115/ATD4-Capital_115_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 410,
+      "display_name": "ATD4-Capital_115_Main",
+      "package": "ATD4-Capital_115_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_115/ATD4-Capital_115_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 410,
+      "display_name": "ATD4-Capital_115_Main",
+      "package": "ATD4-Capital_115_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_115/ATD4-Capital_115_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 410,
+      "display_name": "ATD4-Capital_115_Main",
+      "package": "ATD4-Capital_115_Main",
+      "game_class": "TGATD4Game.TGATD4Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_115/ATD4-Capital_115_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 412,
+      "display_name": "ATD17-Maya_21_Main",
+      "package": "ATD17-Maya_21_Main",
+      "game_class": "TGATD17Game.TGATD17Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_21/ATD17-Maya_21_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 412,
+      "display_name": "ATD17-Maya_21_Main",
+      "package": "ATD17-Maya_21_Main",
+      "game_class": "TGATD17Game.TGATD17Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_21/ATD17-Maya_21_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 412,
+      "display_name": "ATD17-Maya_21_Main",
+      "package": "ATD17-Maya_21_Main",
+      "game_class": "TGATD17Game.TGATD17Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_21/ATD17-Maya_21_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 412,
+      "display_name": "ATD17-Maya_21_Main",
+      "package": "ATD17-Maya_21_Main",
+      "game_class": "TGATD17Game.TGATD17Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_21/ATD17-Maya_21_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 96,
+      "display_name": "ATD-Capital_17_Main",
+      "package": "ATD-Capital_17_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_17/ATD-Capital_17_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 96,
+      "display_name": "ATD-Capital_17_Main",
+      "package": "ATD-Capital_17_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_17/ATD-Capital_17_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 96,
+      "display_name": "ATD-Capital_17_Main",
+      "package": "ATD-Capital_17_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_17/ATD-Capital_17_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 96,
+      "display_name": "ATD-Capital_17_Main",
+      "package": "ATD-Capital_17_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_17/ATD-Capital_17_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 140,
+      "display_name": "ATD-Maya_9_Main",
+      "package": "ATD-Maya_9_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_9/ATD-Maya_9_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 140,
+      "display_name": "ATD-Maya_9_Main",
+      "package": "ATD-Maya_9_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_9/ATD-Maya_9_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 140,
+      "display_name": "ATD-Maya_9_Main",
+      "package": "ATD-Maya_9_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_9/ATD-Maya_9_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 140,
+      "display_name": "ATD-Maya_9_Main",
+      "package": "ATD-Maya_9_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_9/ATD-Maya_9_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 141,
+      "display_name": "ATD-Capital_22_B_Main",
+      "package": "ATD-Capital_22_B_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_22_B/ATD-Capital_22_B_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 141,
+      "display_name": "ATD-Capital_22_B_Main",
+      "package": "ATD-Capital_22_B_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_22_B/ATD-Capital_22_B_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 141,
+      "display_name": "ATD-Capital_22_B_Main",
+      "package": "ATD-Capital_22_B_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_22_B/ATD-Capital_22_B_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 141,
+      "display_name": "ATD-Capital_22_B_Main",
+      "package": "ATD-Capital_22_B_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_22_B/ATD-Capital_22_B_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 186,
+      "display_name": "ATD-Factory_42_Main",
+      "package": "ATD-Factory_42_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_42/ATD-Factory_42_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 186,
+      "display_name": "ATD-Factory_42_Main",
+      "package": "ATD-Factory_42_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_42/ATD-Factory_42_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 186,
+      "display_name": "ATD-Factory_42_Main",
+      "package": "ATD-Factory_42_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_42/ATD-Factory_42_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 186,
+      "display_name": "ATD-Factory_42_Main",
+      "package": "ATD-Factory_42_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_42/ATD-Factory_42_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 213,
+      "display_name": "ATD-Factory_11_Main",
+      "package": "ATD-Factory_11_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_11/ATD-Factory_11_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 213,
+      "display_name": "ATD-Factory_11_Main",
+      "package": "ATD-Factory_11_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_11/ATD-Factory_11_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 213,
+      "display_name": "ATD-Factory_11_Main",
+      "package": "ATD-Factory_11_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_11/ATD-Factory_11_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 213,
+      "display_name": "ATD-Factory_11_Main",
+      "package": "ATD-Factory_11_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_11/ATD-Factory_11_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 244,
+      "display_name": "ATD-Factory_51_Main",
+      "package": "ATD-Factory_51_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_51/ATD-Factory_51_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 244,
+      "display_name": "ATD-Factory_51_Main",
+      "package": "ATD-Factory_51_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_51/ATD-Factory_51_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 244,
+      "display_name": "ATD-Factory_51_Main",
+      "package": "ATD-Factory_51_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_51/ATD-Factory_51_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 244,
+      "display_name": "ATD-Factory_51_Main",
+      "package": "ATD-Factory_51_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Factory_51/ATD-Factory_51_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 378,
+      "display_name": "ATD8-Capital_81_Main",
+      "package": "ATD8-Capital_81_Main",
+      "game_class": "TGATD8Game.TGATD8Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_81/ATD8-Capital_81_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 378,
+      "display_name": "ATD8-Capital_81_Main",
+      "package": "ATD8-Capital_81_Main",
+      "game_class": "TGATD8Game.TGATD8Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_81/ATD8-Capital_81_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 378,
+      "display_name": "ATD8-Capital_81_Main",
+      "package": "ATD8-Capital_81_Main",
+      "game_class": "TGATD8Game.TGATD8Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_81/ATD8-Capital_81_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 378,
+      "display_name": "ATD8-Capital_81_Main",
+      "package": "ATD8-Capital_81_Main",
+      "game_class": "TGATD8Game.TGATD8Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_81/ATD8-Capital_81_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 383,
+      "display_name": "ATD9-Capital_83_Main",
+      "package": "ATD9-Capital_83_Main",
+      "game_class": "TGATD9Game.TGATD9Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_83/ATD9-Capital_83_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 383,
+      "display_name": "ATD9-Capital_83_Main",
+      "package": "ATD9-Capital_83_Main",
+      "game_class": "TGATD9Game.TGATD9Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_83/ATD9-Capital_83_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 383,
+      "display_name": "ATD9-Capital_83_Main",
+      "package": "ATD9-Capital_83_Main",
+      "game_class": "TGATD9Game.TGATD9Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_83/ATD9-Capital_83_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 383,
+      "display_name": "ATD9-Capital_83_Main",
+      "package": "ATD9-Capital_83_Main",
+      "game_class": "TGATD9Game.TGATD9Game",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_83/ATD9-Capital_83_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 391,
+      "display_name": "ATD11-Maya_30_Main",
+      "package": "ATD11-Maya_30_Main",
+      "game_class": "TGATD11Game.TGATD11Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_30/ATD11-Maya_30_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 391,
+      "display_name": "ATD11-Maya_30_Main",
+      "package": "ATD11-Maya_30_Main",
+      "game_class": "TGATD11Game.TGATD11Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_30/ATD11-Maya_30_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 391,
+      "display_name": "ATD11-Maya_30_Main",
+      "package": "ATD11-Maya_30_Main",
+      "game_class": "TGATD11Game.TGATD11Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_30/ATD11-Maya_30_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 391,
+      "display_name": "ATD11-Maya_30_Main",
+      "package": "ATD11-Maya_30_Main",
+      "game_class": "TGATD11Game.TGATD11Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_30/ATD11-Maya_30_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 400,
+      "display_name": "ATD13-Maya_32_Main",
+      "package": "ATD13-Maya_32_Main",
+      "game_class": "TGATD13Game.TGATD13Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_32/ATD13-Maya_32_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 400,
+      "display_name": "ATD13-Maya_32_Main",
+      "package": "ATD13-Maya_32_Main",
+      "game_class": "TGATD13Game.TGATD13Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_32/ATD13-Maya_32_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 400,
+      "display_name": "ATD13-Maya_32_Main",
+      "package": "ATD13-Maya_32_Main",
+      "game_class": "TGATD13Game.TGATD13Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_32/ATD13-Maya_32_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 400,
+      "display_name": "ATD13-Maya_32_Main",
+      "package": "ATD13-Maya_32_Main",
+      "game_class": "TGATD13Game.TGATD13Game",
+      "relative_resource": "TGame/CookedPC/Maps/Maya_32/ATD13-Maya_32_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 405,
+      "display_name": "ATD15-City_88_Main",
+      "package": "ATD15-City_88_Main",
+      "game_class": "TGATD15Game.TGATD15Game",
+      "relative_resource": "TGame/CookedPC/Maps/City_88/ATD15-City_88_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 405,
+      "display_name": "ATD15-City_88_Main",
+      "package": "ATD15-City_88_Main",
+      "game_class": "TGATD15Game.TGATD15Game",
+      "relative_resource": "TGame/CookedPC/Maps/City_88/ATD15-City_88_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 405,
+      "display_name": "ATD15-City_88_Main",
+      "package": "ATD15-City_88_Main",
+      "game_class": "TGATD15Game.TGATD15Game",
+      "relative_resource": "TGame/CookedPC/Maps/City_88/ATD15-City_88_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 405,
+      "display_name": "ATD15-City_88_Main",
+      "package": "ATD15-City_88_Main",
+      "game_class": "TGATD15Game.TGATD15Game",
+      "relative_resource": "TGame/CookedPC/Maps/City_88/ATD15-City_88_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 168,
+      "display_name": "ATD-Capital_34_Main",
+      "package": "ATD-Capital_34_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 168,
+      "display_name": "ATD-Capital_34_Main",
+      "package": "ATD-Capital_34_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 168,
+      "display_name": "ATD-Capital_34_Main",
+      "package": "ATD-Capital_34_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 168,
+      "display_name": "ATD-Capital_34_Main",
+      "package": "ATD-Capital_34_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8197,
+      "map_id": 219,
+      "display_name": "ATD-Capital_34_Integ_Main",
+      "package": "ATD-Capital_34_Integ_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Integ_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8199,
+      "map_id": 219,
+      "display_name": "ATD-Capital_34_Integ_Main",
+      "package": "ATD-Capital_34_Integ_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Integ_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8204,
+      "map_id": 219,
+      "display_name": "ATD-Capital_34_Integ_Main",
+      "package": "ATD-Capital_34_Integ_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Integ_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    },
+    {
+      "mode_id": 8206,
+      "map_id": 219,
+      "display_name": "ATD-Capital_34_Integ_Main",
+      "package": "ATD-Capital_34_Integ_Main",
+      "game_class": "ATDGame.ATDGameInfo",
+      "relative_resource": "TGame/CookedPC/Maps/Capital_34/ATD-Capital_34_Integ_Main.udk",
+      "submodes": [
+        4101,
+        4097,
+        4099,
+        4105,
+        4102
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "mode_id": 260,
+      "key": "ZMAD",
+      "label": "僵尸猎场（PVE 挑战）",
+      "status": "shipped",
+      "evidence": "原有审计条目"
+    },
+    {
+      "mode_id": 8197,
+      "key": "ATD",
+      "label": "塔防",
+      "status": "added",
+      "evidence": "proto_c2cs.tdr EMode_ATD=8197"
+    },
+    {
+      "mode_id": 8199,
+      "key": "ATD2",
+      "label": "无尽塔防",
+      "status": "added",
+      "evidence": "EMode_ATD2=8199，复用塔防地图族"
+    },
+    {
+      "mode_id": 8204,
+      "key": "ATD3",
+      "label": "僵尸塔防",
+      "status": "added",
+      "evidence": "EMode_ATD3=8204，复用塔防地图族"
+    },
+    {
+      "mode_id": 8206,
+      "key": "ATD4",
+      "label": "欢乐防线（星门要塞）",
+      "status": "added",
+      "evidence": "EMode_ATD4=8206，对应 ATD4_* 地图族"
+    },
+    {
+      "mode_id": 8193,
+      "key": "SV",
+      "label": "生存",
+      "status": "pending",
+      "evidence": "EMode_SV=8193"
+    },
+    {
+      "mode_id": 8194,
+      "key": "IF",
+      "label": "保卫",
+      "status": "pending",
+      "evidence": "EMode_IF=8194"
+    },
+    {
+      "mode_id": 8195,
+      "key": "LD",
+      "label": "围剿",
+      "status": "pending",
+      "evidence": "EMode_LD=8195"
+    },
+    {
+      "mode_id": 8200,
+      "key": "BP",
+      "label": "猎魔乐园",
+      "status": "pending",
+      "evidence": "EMode_BP=8200"
+    },
+    {
+      "mode_id": 8207,
+      "key": "KZ",
+      "label": "极限挑战",
+      "status": "pending",
+      "evidence": "EMode_KZ=8207"
+    }
+  ],
+  "difficulty_scale": {
+    "source": "client/TGame/TDR/proto_c2cs.tdr SUBMODE_TYPE_PVE_* + pve_audit/maps-round2/difficulty_getter_adapter.js hunter table",
+    "order": [
+      "简单",
+      "普通",
+      "英雄",
+      "高级英雄"
+    ],
+    "ladder": [
+      {
+        "index": 0,
+        "submode": 4101,
+        "enum": "SUBMODE_TYPE_PVE_EASY",
+        "label": "简单"
+      },
+      {
+        "index": 1,
+        "submode": 4097,
+        "enum": "SUBMODE_TYPE_PVE_NORMAL",
+        "label": "普通"
+      },
+      {
+        "index": 2,
+        "submode": 4099,
+        "enum": "SUBMODE_TYPE_PVE_HERO",
+        "label": "英雄"
+      },
+      {
+        "index": 3,
+        "submode": 4105,
+        "enum": "SUBMODE_TYPE_PVE_HEROELITE",
+        "label": "高级英雄"
+      },
+      {
+        "index": 3,
+        "submode": 4102,
+        "enum": "SUBMODE_TYPE_PVE_INFERNO",
+        "label": "炼狱"
+      }
+    ],
+    "submode_to_index": {
+      "4101": 0,
+      "4097": 1,
+      "4099": 2,
+      "4105": 3,
+      "4102": 3
+    }
+  }
+}
